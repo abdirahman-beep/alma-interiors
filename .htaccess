@@ -1,0 +1,17 @@
+# Alma Interiors — Apache configuration for shared hosting
+DirectoryIndex index.php index.html
+
+# Force HTTPS when SSL is enabled (uncomment after SSL is active)
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Block direct access to sensitive folders
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^php/config\.local\.php$ - [F,L]
+    RewriteRule ^sql/ - [F,L]
+    RewriteRule ^mysql-data/ - [F,L]
+</IfModule>
+
+Options -Indexes

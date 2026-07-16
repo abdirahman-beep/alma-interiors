@@ -1,0 +1,6 @@
+<?php
+/**
+ * Local database overrides (not committed to git)
+ * Copy this file to config.local.php and set your MySQL password.
+ */
+$dbPass = 'YOUR_MYSQL_ROOT_PASSWORD';

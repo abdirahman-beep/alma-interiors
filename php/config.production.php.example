@@ -1,0 +1,16 @@
+<?php
+/**
+ * PRODUCTION hosting settings
+ * Copy to config.local.php on your live server and fill in real values.
+ * Do NOT commit config.local.php with passwords to public repos.
+ */
+
+// Your live website URL (no trailing slash)
+// Example: https://almainteriorsltd.com
+$siteUrl = 'https://YOUR-DOMAIN.com';
+
+// MySQL credentials from cPanel → MySQL Databases
+$dbHost = 'localhost';
+$dbName = 'your_cpanel_db_name';
+$dbUser = 'your_cpanel_db_user';
+$dbPass = 'your_strong_db_password';

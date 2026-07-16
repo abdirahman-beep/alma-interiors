@@ -1,0 +1,19 @@
+# Local secrets
+php/config.local.php
+
+# Local database files
+mysql-data/
+
+# Deployment package
+alma-interiors-deploy.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Cursor / IDE
+.cursor/
+
+# Generated AI images (optional large files)
+images/curtain-generated-*.jpg
